@@ -4,50 +4,66 @@
 
 **A whole AI family, exclusively yours. · 一整个 AI 家族，只属于你。**
 
-Run a dedicated multi-agent team on your Mac that plans, collaborates, and delivers hours-long complex projects end-to-end.
+Run a dedicated team of 12 specialized AI roles natively on your Mac — planning, executing, reviewing, and delivering hours-long real-world workflows end-to-end.
 
-[![Website](https://img.shields.io/badge/Website-haiboss.online-c8b289?style=flat-square)](https://haiboss.online/)
-[![Version](https://img.shields.io/badge/macOS-v0.3.332_Notarized-111317?style=flat-square)](https://haiboss.online/downloads/hai-boss-0.3.332.html)
-[![Platform](https://img.shields.io/badge/Apple_Silicon-1.10_GB-007aff?style=flat-square)](https://haiboss.online/)
+[![Release](https://img.shields.io/github/v/release/chatgpt18515056062-lgtm/HaiBoss-Desktop?style=flat-square&color=c9a468)](https://github.com/chatgpt18515056062-lgtm/HaiBoss-Desktop/releases/latest)
+[![Platform](https://img.shields.io/badge/macOS-Apple%20Silicon-111317?style=flat-square)](https://haiboss.online/en/)
+[![Notarized](https://img.shields.io/badge/Apple-Notarized-34c759?style=flat-square)](https://haiboss.online/downloads/hai-boss-0.3.336.html)
 [![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-6e6e73?style=flat-square)](./LICENSE)
 
-[Official Website](https://haiboss.online/) · [Download v0.3.332](https://haiboss.online/downloads/hai-boss-0.3.332.html) · [Mobile Companion](https://haiboss.online/downloads/mobile.html) · [Issues](https://github.com/chatgpt18515056062-lgtm/HaiBoss-Desktop/issues)
+[English](./README.md) · [简体中文](./README.zh-CN.md) · [English Site](https://haiboss.online/en/) · [中文官网](https://haiboss.online/) · [Download v0.3.336](https://haiboss.online/downloads/hai-boss-0.3.336.html) · [Mobile Companion](https://haiboss.online/downloads/mobile.html)
 
 </div>
 
 ---
 
-![HaiBoss Hero](./assets/hero-poster.jpg)
+![HaiBoss Hero](./assets/slide-01-hero.png)
 
-## Overview
+## Why HaiBoss?
 
-**HaiBoss** is a native macOS desktop AI company environment built for creators, founders, and builders who want real deliverables instead of isolated chat threads.
+Most AI tools trap you inside isolated chat threads. **HaiBoss** is a native macOS desktop AI company environment — built with **12 specialized AI members**, **7 governance centers**, and a **Mobile Companion** so complex multi-hour projects actually ship.
 
-- **Persistent Multi-Agent Team**: Specialized roles coordinate across planning, execution, review, and delivery.
-- **Hours-Long Autonomous Runs**: Designed to sustain complex workflows with structured Agent Swarm Loops and verifiable outputs.
-- **Action Center, Model Center & Runtime History**: Transparent visibility into every decision, tool call, and artifact.
-- **Mobile Companion**: Check progress and interact with your AI family on the go.
-
-![HaiBoss Office Overview](./assets/office-overview-v1.webp)
-
----
-
-## Latest Release: `v0.3.332`
-
-- **Platform**: macOS · Apple Silicon (`arm64`) · Apple Notarized
-- **Size**: `1.10 GB`
-- **Official Download Page**: [haiboss.online/downloads/hai-boss-0.3.332.html](https://haiboss.online/downloads/hai-boss-0.3.332.html)
+- **12 Dedicated AI Members**: Chief of Staff (Xiaojiu), Family Office Steward (Edward), PR Director (Amélie), Group CEO (Arjun), Fitness Coach (Noah), Nutritionist (Mia), Health Manager (Lin An), Mental Support (Elena), Research Advisor (Prof. Chen), Legal Counsel (Gu Heng), Creative Director (Leo), and Travel Advisor (Clara).
+- **Multi-Hour Agent Swarm Runs**: Structured planning, scoped execution, checkpoints, and human approval gates keep long-running work reliable.
+- **Bring Your Own Models (BYOK)**: Connect DeepSeek, Qwen, Claude, GPT, or any OpenAI-compatible API endpoint with live capability checks.
+- **Local-First Browser & Desktop Control**: Authorize browser proxies and desktop automation per team — your login sessions stay strictly on your own Mac.
+- **Auditable Deliverables**: Native-format exports, previews, and Runtime Trace logs for every decision and tool call.
 
 ---
 
-## 中文简介
+## Showcase Gallery
 
-**HaiBoss** 是一款专为创作者与独立构建者打造的 macOS 原生多智能体桌面工作台，让一支专属 AI 家族持续协作跑通长达数小时的复杂创作与交付任务。
+![12-Member AI Family](./assets/slide-02-family.png)
 
-- 官网主页：[https://haiboss.online/](https://haiboss.online/)
-- Mac 公证版下载（`v0.3.332`，`1.10 GB`）：[https://haiboss.online/downloads/hai-boss-0.3.332.html](https://haiboss.online/downloads/hai-boss-0.3.332.html)
-- 手机版说明：[https://haiboss.online/downloads/mobile.html](https://haiboss.online/downloads/mobile.html)
+![Multi-Agent Studio & Governance](./assets/slide-03-office.png)
 
-## Repository Notice & License
+| Model Center & Action Control | Deliverables & Role Workspaces |
+| :---: | :---: |
+| ![Models & Actions](./assets/slide-04-models-actions.png) | ![Deliverables](./assets/slide-05-deliverables.png) |
 
-HaiBoss is proprietary, closed-source software (`All Rights Reserved`). This public repository hosts official product documentation, release notes, and issue tracking. See [LICENSE](./LICENSE).
+---
+
+## Latest Release: `v0.3.336` (2026-12-29)
+
+| Field | Value |
+| :--- | :--- |
+| **Build** | `0.3.336-238f2f95` |
+| **Platform** | macOS · Apple Silicon (`arm64`) · Apple Developer ID Notarized |
+| **Size** | `1.10 GB` (`1,095,596,354 bytes`) |
+| **Official Download Page** | [haiboss.online/downloads/hai-boss-0.3.336.html](https://haiboss.online/downloads/hai-boss-0.3.336.html) |
+| **SHA-256** | `d871e29fb1c2830cca847ebf618069626dc0af93e27a0ad244fdb63612b8893c` |
+
+> **Transparency note for international users**: The desktop UI is currently Chinese-first (full English localization is on the roadmap), and the current public download page links to Quark Cloud Drive. Full BYOK support works with any OpenAI-compatible API endpoint.
+
+Verify locally after downloading:
+```bash
+shasum -a 256 "$HOME/Downloads/HaiBoss-0.3.336-arm64-已公证.dmg"
+```
+
+---
+
+## License & Repository Notice
+
+HaiBoss is proprietary, closed-source software (`All Rights Reserved`). This public repository serves as the official showcase, documentation hub, release notes archive, and issue tracker. See [LICENSE](./LICENSE).
+
+If HaiBoss inspires you, please give this repo a ⭐ **Star** and share feedback in [Issues](https://github.com/chatgpt18515056062-lgtm/HaiBoss-Desktop/issues)!
