@@ -8,10 +8,10 @@ A dedicated multi-agent team running hours-long creative & real-world workflows 
 
 [![Release](https://img.shields.io/github/v/release/chatgpt18515056062-lgtm/HaiBoss-Desktop?style=flat-square&color=c9a468)](https://github.com/chatgpt18515056062-lgtm/HaiBoss-Desktop/releases/latest)
 [![Platform](https://img.shields.io/badge/macOS-Apple%20Silicon-111317?style=flat-square)](https://haiboss.online/en/)
-[![Notarized](https://img.shields.io/badge/Apple-Notarized-34c759?style=flat-square)](https://github.com/chatgpt18515056062-lgtm/HaiBoss-Desktop/releases/download/v0.3.336/HaiBoss-0.3.336-arm64-notarized.dmg)
+[![Notarized](https://img.shields.io/badge/Apple-Notarized-34c759?style=flat-square)](https://github.com/chatgpt18515056062-lgtm/HaiBoss-Desktop/releases/download/v0.3.352/HaiBoss-0.3.352-arm64-notarized.dmg)
 [![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-6e6e73?style=flat-square)](./LICENSE)
 
-[English](./README.md) · [简体中文](./README.zh-CN.md) · [Direct Download (v0.3.336 DMG)](https://github.com/chatgpt18515056062-lgtm/HaiBoss-Desktop/releases/download/v0.3.336/HaiBoss-0.3.336-arm64-notarized.dmg) · [English Site](https://haiboss.online/en/) · [中文官网](https://haiboss.online/) · [China Fast Mirror](https://haiboss.online/downloads/hai-boss-0.3.336.html)
+[English](./README.md) · [简体中文](./README.zh-CN.md) · [Direct Download (v0.3.352 DMG)](https://github.com/chatgpt18515056062-lgtm/HaiBoss-Desktop/releases/download/v0.3.352/HaiBoss-0.3.352-arm64-notarized.dmg) · [English Site](https://haiboss.online/en/) · [中文官网](https://haiboss.online/) · [China Fast Mirror](https://haiboss.online/downloads/hai-boss-0.3.352.html)
 
 </div>
 
@@ -64,22 +64,22 @@ Most AI agent tools feel built for coders — blank prompt boxes, heavy session 
 
 ---
 
-## Latest Release: `v0.3.336` (2026-12-29)
+## Latest Release: `v0.3.352` (2026-12-31)
 
 | Field | Value |
 | :--- | :--- |
-| **Build** | `0.3.336-238f2f95` |
+| **Build** | `0.3.352-ef597a15` |
 | **Platform** | macOS · Apple Silicon (`arm64`) · Apple Developer ID Notarized |
-| **Size** | `1.10 GB` (`1,095,596,354 bytes`) |
-| **Direct Download (Global CDN)** | [HaiBoss-0.3.336-arm64-notarized.dmg](https://github.com/chatgpt18515056062-lgtm/HaiBoss-Desktop/releases/download/v0.3.336/HaiBoss-0.3.336-arm64-notarized.dmg) |
-| **China Fast Mirror (Quark)** | [haiboss.online/downloads/hai-boss-0.3.336.html](https://haiboss.online/downloads/hai-boss-0.3.336.html) |
-| **SHA-256** | `d871e29fb1c2830cca847ebf618069626dc0af93e27a0ad244fdb63612b8893c` |
+| **Size** | `1.12 GB` (`1,118,479,144 bytes`) |
+| **Direct Download (Global CDN)** | [HaiBoss-0.3.352-arm64-notarized.dmg](https://github.com/chatgpt18515056062-lgtm/HaiBoss-Desktop/releases/download/v0.3.352/HaiBoss-0.3.352-arm64-notarized.dmg) |
+| **China Fast Mirror (Quark)** | [haiboss.online/downloads/hai-boss-0.3.352.html](https://haiboss.online/downloads/hai-boss-0.3.352.html) |
+| **SHA-256** | `4197d6fa887825d748501280b42274436af33457a62258bbbd841196f8211040` |
 
 > **Transparency note for international users**: Direct global DMG hosting via GitHub Releases is live (no login required), while a Quark Cloud Drive mirror is kept for fast downloads inside Mainland China. The desktop UI is currently Chinese-first (full English localization is on the roadmap). Built-in default quota works out of the box, or connect any OpenAI-compatible model API.
 
 Verify locally after downloading:
 ```bash
-shasum -a 256 "$HOME/Downloads/HaiBoss-0.3.336-arm64-notarized.dmg"
+shasum -a 256 "$HOME/Downloads/HaiBoss-0.3.352-arm64-notarized.dmg"
 ```
 
 ---

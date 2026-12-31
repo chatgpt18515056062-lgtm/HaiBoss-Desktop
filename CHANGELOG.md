@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.3.352 — 2026-12-31
+
+- Added new built-in persona (Luyuan, Traditional Chinese Metaphysics & Feng Shui Advisor) alongside core multi-engine orchestration and stratified long-horizon memory upgrades.
+- Upgraded Unattended Blackout Hosting with HiDPI virtual display, AC & battery clamshell support, automatic low-battery sleep protection, and zero-conflict LidKeep yield.
+- Refined reasoning depth alignment, team collaboration visibility, and overall desktop responsiveness & stability.
+- SHA-256: `4197d6fa887825d748501280b42274436af33457a62258bbbd841196f8211040`
+
 ## v0.3.336 — 2026-12-29
 
 - Upgraded engineering delivery closure and automated quality self-checks for higher reliability on complex multi-hour tasks.

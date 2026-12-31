@@ -8,10 +8,10 @@
 
 [![Release](https://img.shields.io/github/v/release/chatgpt18515056062-lgtm/HaiBoss-Desktop?style=flat-square&color=c9a468)](https://github.com/chatgpt18515056062-lgtm/HaiBoss-Desktop/releases/latest)
 [![Platform](https://img.shields.io/badge/macOS-Apple%20Silicon-111317?style=flat-square)](https://haiboss.online/)
-[![Notarized](https://img.shields.io/badge/Apple-Notarized-34c759?style=flat-square)](https://github.com/chatgpt18515056062-lgtm/HaiBoss-Desktop/releases/download/v0.3.336/HaiBoss-0.3.336-arm64-notarized.dmg)
+[![Notarized](https://img.shields.io/badge/Apple-Notarized-34c759?style=flat-square)](https://github.com/chatgpt18515056062-lgtm/HaiBoss-Desktop/releases/download/v0.3.352/HaiBoss-0.3.352-arm64-notarized.dmg)
 [![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-6e6e73?style=flat-square)](./LICENSE)
 
-[English](./README.md) · [简体中文](./README.zh-CN.md) · [GitHub 直链下载 (v0.3.336)](https://github.com/chatgpt18515056062-lgtm/HaiBoss-Desktop/releases/download/v0.3.336/HaiBoss-0.3.336-arm64-notarized.dmg) · [国内高速镜像（夸克）](https://haiboss.online/downloads/hai-boss-0.3.336.html) · [中文官网](https://haiboss.online/) · [英文落地页](https://haiboss.online/en/) · [手机版说明](https://haiboss.online/downloads/mobile.html)
+[English](./README.md) · [简体中文](./README.zh-CN.md) · [GitHub 直链下载 (v0.3.352)](https://github.com/chatgpt18515056062-lgtm/HaiBoss-Desktop/releases/download/v0.3.352/HaiBoss-0.3.352-arm64-notarized.dmg) · [国内高速镜像（夸克）](https://haiboss.online/downloads/hai-boss-0.3.352.html) · [中文官网](https://haiboss.online/) · [英文落地页](https://haiboss.online/en/) · [手机版说明](https://haiboss.online/downloads/mobile.html)
 
 </div>
 
@@ -47,11 +47,11 @@
 
 > 纸上得来终觉浅，派几个大活儿才能真正体会。
 
-## 最新版本：`v0.3.336`（2026-12-29）
+## 最新版本：`v0.3.352`（2026-12-31）
 
-- **海外 / 免登录直链（GitHub CDN）**：[HaiBoss-0.3.336-arm64-notarized.dmg](https://github.com/chatgpt18515056062-lgtm/HaiBoss-Desktop/releases/download/v0.3.336/HaiBoss-0.3.336-arm64-notarized.dmg)（`1.10 GB` · `1,095,596,354 bytes`）
-- **国内高速下载（夸克网盘）**：[haiboss.online/downloads/hai-boss-0.3.336.html](https://haiboss.online/downloads/hai-boss-0.3.336.html)
-- **SHA-256**：`d871e29fb1c2830cca847ebf618069626dc0af93e27a0ad244fdb63612b8893c`
+- **海外 / 免登录直链（GitHub CDN）**：[HaiBoss-0.3.352-arm64-notarized.dmg](https://github.com/chatgpt18515056062-lgtm/HaiBoss-Desktop/releases/download/v0.3.352/HaiBoss-0.3.352-arm64-notarized.dmg)（`1.12 GB` · `1,118,479,144 bytes`）
+- **国内高速下载（夸克网盘）**：[haiboss.online/downloads/hai-boss-0.3.352.html](https://haiboss.online/downloads/hai-boss-0.3.352.html)
+- **SHA-256**：`4197d6fa887825d748501280b42274436af33457a62258bbbd841196f8211040`
 
 *(两个渠道为同一已公证安装包，SHA-256 完全一致。)*
 
